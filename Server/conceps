@@ -1,0 +1,14 @@
+tcp/ip socket programming
+congruency and multithreading
+mutex and sync
+data structures like hash tables, vectors
+parsing and resp protocol 
+file i/o persistance
+signal handling
+command processing and response formatting
+singleton pattern
+bitwise operators
+std libraries
+
+RedisServer class
+RedisDatabse class- all ops - getting setting etc
